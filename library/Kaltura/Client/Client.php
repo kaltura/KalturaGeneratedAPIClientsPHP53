@@ -327,8 +327,8 @@ class Client extends Base
 	{
 		parent::__construct($config);
 		
-		$this->setClientTag('php5:26-11-21');
-		$this->setApiVersion('23.12.0');
+		$this->setClientTag('php5:26-12-05');
+		$this->setApiVersion('23.13.0');
 	}
 	
 	/**
